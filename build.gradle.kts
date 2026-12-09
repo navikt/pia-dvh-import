@@ -6,7 +6,7 @@ val iaFellesVersion = "3.1.2"
 val kafkaClientsVersion = "4.4.0"
 val kotliqueryVersion = "1.9.1"
 val kotestVersion = "6.2.7"
-val kotlinVersion = "2.4.21"
+val kotlinVersion = "2.5.0"
 val ktorVersion = "3.6.2"
 val logbackVersion = "1.6.8"
 val logstashLogbackEncoderVersion = "9.0"
@@ -18,8 +18,8 @@ val wiremockStandaloneVersion = "3.13.2"
 val opentelemetryLogbackMdcVersion = "2.34.0-alpha"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     id("application")
 }
 
