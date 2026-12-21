@@ -1,16 +1,16 @@
-val flywayPostgresqlVersion = "13.13.0"
-val gcsNioVersion = "0.144.0"
-val googleCloudStorageVersion = "2.80.0"
+val flywayPostgresqlVersion = "13.14.0"
+val gcsNioVersion = "0.145.0"
+val googleCloudStorageVersion = "2.81.0"
 val hikariCPVersion = "7.1.0"
 val iaFellesVersion = "3.1.2"
 val kafkaClientsVersion = "4.4.0"
 val kotliqueryVersion = "1.9.1"
 val kotestVersion = "6.2.7"
-val kotlinVersion = "2.4.21"
+val kotlinVersion = "2.5.0"
 val ktorVersion = "3.6.2"
 val logbackVersion = "1.6.8"
 val logstashLogbackEncoderVersion = "9.0"
-val mockServerVersion = "2.52.3"
+val mockServerVersion = "2.52.4"
 val postgresqlVersion = "42.7.15"
 val prometheusVersion = "1.18.0"
 val testcontainersVersion = "2.0.5"
@@ -18,8 +18,8 @@ val wiremockStandaloneVersion = "3.13.2"
 val opentelemetryLogbackMdcVersion = "2.34.0-alpha"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     id("application")
 }
 
@@ -54,7 +54,7 @@ dependencies {
     // Google Cloud Storage
     implementation("com.google.cloud:google-cloud-storage:$googleCloudStorageVersion")
     // Kafka
-    implementation("at.yawk.lz4:lz4-java:1.15.0")
+    implementation("at.yawk.lz4:lz4-java:1.16.0")
     implementation("org.apache.kafka:kafka-clients:$kafkaClientsVersion") {
         // "Fikser CVE-2025-12183 - lz4-java >1.8.1 har sårbar versjon (transitive dependency fra kafka-clients:4.1.0)"
         exclude("org.lz4", "lz4-java")
